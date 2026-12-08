@@ -8,7 +8,7 @@
 
 # ☕ Welcome to My Profile!
 
-Hi, I'm **PedroRihan**.
+Hi, I'm **Pedro Rihan**.
 
 🎓 Computer Science Student
 💻 Web Developer
